@@ -48,28 +48,4 @@ HelpDesk
 | 9 | База данных: 6 таблиц, PK/FK/UNIQUE/DEFAULT, тестовые данные, SQL-скрипт |
 | 10 | Подключение через ADO.NET: заявки и справочники загружаются из SQL Server |
 
-## Публикация на GitHub (первый раз)
 
-1. На github.com нажать **New repository**, имя `HelpDesk`, оставить **пустым** (без README, .gitignore и лицензии), нажать **Create repository**.
-2. Открыть терминал (PowerShell / Git Bash) **внутри папки `HelpDesk`** (там, где лежит этот файл) и выполнить:
-
-```bash
-git init
-git config core.quotepath false
-git add .
-git commit -m "HelpDesk: документация ПР 1-10, база данных, WPF-проект"
-git branch -M main
-git remote add origin https://github.com/KIza121/HelpDesk.git
-git push -u origin main
-```
-
-3. Обновить страницу репозитория — должны появиться папки `Документация`, `База_данных`, `Исходный_код`.
-4. Скопировать ссылку на репозиторий в ПР №9 и ПР №10.
-
-## Последующие изменения
-
-```bash
-git add .
-git commit -m "Описание изменений"
-git push
-```
